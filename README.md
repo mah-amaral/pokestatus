@@ -6,7 +6,7 @@ Funciona só no navegador, sem servidor próprio. Os dados e as imagens vêm da 
 
 ## Como abrir
 
-- **Online:** https://mahamaral-ds.github.io/pokestatus/
+- **Online:** https://mah-amaral.github.io/pokestatus/
 - **No computador (local):** na pasta do projeto, rode o comando abaixo e abra http://localhost:8765
 
 ```
